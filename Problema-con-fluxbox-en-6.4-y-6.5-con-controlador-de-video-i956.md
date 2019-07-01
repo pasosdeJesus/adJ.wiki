@@ -1,3 +1,14 @@
+Video reconocido por Kernel:
+$ dmesg | grep drm
+inteldrm0 at pci0 dev 2 function 0 "Intel UHD Graphics 620" rev 0x07
+drm0 at inteldrm0
+inteldrm0: msi
+error: [drm:pid0:i915_firmware_load_error_print] *ERROR* failed to load firmware i915/kbl_dmc_ver1.bin (-22)
+inteldrm0: 1366x768, 32bpp
+wsdisplay0 at inteldrm0 mux 1: console (std, vt100 emulation)
+
+Controlador de video usado por Xorg:
+
 Cuando se realizan operaciones con ratón en ocasiones deja de responder a las pulsaciones de botones del ratón y al teclado (como si tuviera una capa encima de todas las ventanas que capturara todos los eventos de teclado y ratón).
 Incluso si hay ventanas donde se reproduce un video, la reproducción continúa, el cursos del mouse  se mueve --con el mismo icono de cuando quedó pegado.
 
