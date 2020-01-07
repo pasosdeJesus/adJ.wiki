@@ -69,3 +69,19 @@ OpenBSD area: 256-7814037167; size: 7814036911; free: 47
 /dev/rsd0c> w
 /dev/rsd0c> q
 ```
+
+3. Inicialice la partición creada para usarla con OpenBSD/adJ:
+```
+doas newfs /dev/rsd0a
+```
+
+4. Monte la partición 
+```
+$ doas mount /dev/sd0a /mnt/usb
+$ df -h
+Filesystem     Size    Used   Avail Capacity  Mounted on
+...
+/dev/sd0a      3.6T    8.0K    3.4T     0%    /mnt/usb
+```
+
+5. Haga sus copias
