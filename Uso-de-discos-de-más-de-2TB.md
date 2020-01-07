@@ -84,4 +84,4 @@ Filesystem     Size    Used   Avail Capacity  Mounted on
 /dev/sd0a      3.6T    8.0K    3.4T     0%    /mnt/usb
 ```
 
-5. Haga sus copias
+5. Use su disco escribiendo en `/mnt/usb`
