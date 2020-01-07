@@ -1,7 +1,7 @@
 Aunque el programa `fdisk` de OpenBSD tiene una limitación para manejar discos de más de 2TB, es posible usarlos porque paradojicamente el programa `disklabel` si puede operarlos como se explica a continuación.
 
 
-El siguiente ejemplo emplea un disco externo de 4TB para copias de respaldo, reconocido como `sd0`
+El siguiente ejemplo emplea un disco externo de 4TB para copias de respaldo, reconocido como `sd0`, se ha ejecutado en un adJ 6.5 pero el mismo procedimiento se había realizado en versiones anteriores.
 
 ```sh
 $ dmesg | grep sd0
