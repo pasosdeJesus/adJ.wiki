@@ -26,7 +26,7 @@ Offset: 0       Signature: 0xAA55
 *3: A6      0   1   2 -  32959 510 255 [         256:  4294852544 ] OpenBSD     
 ```
 
-2. Con `disklabel` cambie el área usada por OpenBSD y cree particiones. En el ejemplo siguiente se creará una sola.
+2. Con `disklabel` cambie el área usada por OpenBSD para usar todo el disco (con `*`) y cree particiones. En el ejemplo siguiente se creará una sola.
 ```
 $ doas disklabel -E /dev/rsd0c
 Label editor (enter '?' for help at any prompt)
