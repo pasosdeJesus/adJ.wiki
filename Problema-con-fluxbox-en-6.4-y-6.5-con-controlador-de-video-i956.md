@@ -11,7 +11,6 @@ Video reconocido por Kernel:
         inteldrm0: 1366x768, 32bpp
         wsdisplay0 at inteldrm0 mux 1: console (std, vt100 emulation)
 
-Controlador de video usado por Xorg:
 
 Cuando se realizan operaciones con ratón en ocasiones deja de responder a las pulsaciones de botones del ratón y al teclado (como si tuviera una capa encima de todas las ventanas que capturara todos los eventos de teclado y ratón).
 Incluso si hay ventanas donde se reproduce un video, la reproducción continúa, el cursor del mouse  se mueve --con el mismo icono de cuando quedó pegado.
