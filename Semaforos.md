@@ -9,3 +9,5 @@ Según sys/sem.h
 #define»KERN_SEMINFO_SEMVMX»8»/* int: semaphore maximum value */                 
 #define»KERN_SEMINFO_SEMAEM»9»/* int: adjust on exit max value */                
 #define»KERN_SEMINFO_MAXID»·10»·/* number of valid semaphore sysctls */        
+
+Repasando kern/sysv_sem.c
