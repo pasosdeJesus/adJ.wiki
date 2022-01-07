@@ -1,3 +1,6 @@
+Un semáforo previene el uso simultaneo de un recurso compartido por varios hilos de ejecución.  Por ejemplo el acceso a una base de datos por parte de varios usuarios requiere Suponga que tiene una base de datos con el balance en banco, y que se intenta debitar de la cuenta desde dos cajeros automáticos simultaneamente.  Es necesario un mecanismo que asegure que se hagan de manera atómica: 1) examinar el balance, 2) si hay suficiente permitir el retiro, 3) descontar lo retirado del balance.
+
+ con una base de datos las escrituras por parte de dos usuarios
 Hay 2 grandes APIs para usar semáforos en OpenBSD
 
 1. System V:  `semctl`, `semget`, `semop`
@@ -18,3 +21,7 @@ Según sys/sem.h
 
 
 Repasando kern/sysv_sem.c
+
+Por su parte PostgreSQL implementa PGSemaphore de diversas maneras en cada
+plataforma, en OpenBSD/adJ con el API de POSIX.  La implementación de PGSemaphore
+localiza un máximo de semaforos usables.
