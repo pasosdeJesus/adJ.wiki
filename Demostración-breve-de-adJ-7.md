@@ -1,22 +1,27 @@
-# Diferencias con OpenBSD
+# 1. Apariencia Inicial
 
-Hemos resumido las diferencias en: https://github.com/pasosdeJesus/adJ/blob/main/Novedades_OpenBSD.md
+* `xenodm` presenta el logo de adJ
+* Cuando está completamente instalado usa fluxbox
+* Hay instrucciones para usar tmux, zsh y neovim
 
-Vamos a demostrar sólo la más compleja que es el soporte de xlocale.
-1. Chequeos rápidos para saber si corro OpenBSD o adJ:
+# 2. Chequeos rápidos para saber que corró  adJ:
+
 * `/var/log/daemon` en adJ no existe sino que es `/var/log/servicio`
-* `vmstat -s` en OpenBSD dice pagedaemon pero 
+* `vmstat -s` en OpenBSD dice `pagedaemon` mientras que en adJ dice `pageservice`
 
-2. Cotejaciones o comparaciones (del inglés collate)
-2.1 Efectos en programas con los que se interactuan como usuario final
-* En general funciona la ordenación en español.
-* Con el paquete colorls modificado de adJ, en la terminal ejecutar:
+# 3. Diferencia más compleja respecto a OpenBSD: xlocale
+
+Hemos resumido las diferencias en: <https://github.com/pasosdeJesus/adJ/blob/main/Novedades_OpenBSD.md>
+
+## 3.1 Las comparaciones o cotejaciones (collate) funcionan en muchos programas
+* Con el paquete `colorls` modificado de adJ, en la terminal ejecutar:
 ```
 touch a
 touch í
 touch o
 ls -l
 ```
+
 * En PostgreSQL opera bien la cotejación (collate en ingleś). Por ejemplo en el PostgreSQL estándar de OpenBSD lo siguiente
 ```
 SELECT 'Á' < 'B' COLLATE "es_CO.UTF-8";
@@ -25,8 +30,8 @@ produce falso, mientras que lo análogo en adJ (cambiando el locale) produce ver
 ```
 SELECT 'Á' < 'B' COLLATE "es_co_utf_8";
 ```
+* Hace mucho no uso LibreOffice en OpenBSD si alguno puede probar ordenar 3 palabras en Calc: ñoño, mamá, papá debería dejar ñoño en medio de papá y mamá.
 
 
-*  (hace mucho no uso LibreOffice en OpenBSD si alguno puede probar ordenar 3 palabras en Calc: ñoño, mamá, papá debería dejar ñoño en medio de papá y mamá).
-*
+## 3.2 Para los desarrolladores casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes (no se ha implementado para todo UTF-8 sino sólo para lo típico del español, tampoco se ha implementado Las comparaciones o cotejaciones (collate) funcionan en muchos programas
 
