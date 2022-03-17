@@ -13,7 +13,8 @@
 
 Hemos resumido las diferencias en: <https://github.com/pasosdeJesus/adJ/blob/main/Novedades_OpenBSD.md>
 
-## 3.1 Las comparaciones o cotejaciones (collate) funcionan en muchos programas
+Las comparaciones o cotejaciones (collate) funcionan en muchos programas por ejemplo:
+
 * Con el paquete `colorls` modificado de adJ, en la terminal ejecutar:
 ```
 touch a
@@ -33,5 +34,9 @@ SELECT 'Á' < 'B' COLLATE "es_co_utf_8";
 * Hace mucho no uso LibreOffice en OpenBSD si alguno puede probar ordenar 3 palabras en Calc: ñoño, mamá, papá debería dejar ñoño en medio de papá y mamá.
 
 
-## 3.2 Para los desarrolladores casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes (no se ha implementado para todo UTF-8 sino sólo para lo típico del español, tampoco se ha implementado Las comparaciones o cotejaciones (collate) funcionan en muchos programas
+Casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes tanto en C como en perl, aunque falta:
+* En libc implementar algoritmo de comparación UNICODE
+* En libc implementar Thread Local Storage
+* Ampliar soporte para C++
+* Verificar soporte de otros lenguajes
 
