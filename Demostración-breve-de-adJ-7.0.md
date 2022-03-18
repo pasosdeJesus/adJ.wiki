@@ -41,7 +41,7 @@ produce falso, mientras que lo análogo en adJ (cambiando el locale) produce ver
 SELECT 'Á' < 'B' COLLATE "es_co_utf_8";
 ```
 * Si examinamos un directorio con firefox, el ordenamiento de los archivos será en inglés con OpenBSD..
-![image](https://user-images.githubusercontent.com/701221/158938930-0627b105-1054-40c0-b1aa-16d5951ccfb5.png)
+![image](https://user-images.githubusercontent.com/701221/158939000-5af31053-ec13-4bf0-bd5b-cc31cdd45a8a.png)
 
 
 Casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes tanto en C como en perl, aunque falta:
