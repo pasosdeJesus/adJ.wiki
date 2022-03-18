@@ -13,7 +13,7 @@
 
 Hay varias diferencias que hemos resumido en <https://github.com/pasosdeJesus/adJ/blob/main/Novedades_OpenBSD.md> pero sin duda la más profunda hasta el momento es que adJ incluye locale y xlocale en la librería de C adaptados de FreeBSD, mientras que OpenBSD ha decidido no soportar esos componentes de POSIX.
 
-En consecuencias las comparaciones o cotejaciones (en inglés collations) funcionan en muchos programas por ejemplo:
+En consecuencias las comparaciones o cotejaciones (en inglés collations) funcionan en muchos programas, por ejemplo:
 
 * Con el paquete `colorls` modificado de adJ, en la terminal ejecutar:
 ```
@@ -40,7 +40,9 @@ produce falso, mientras que lo análogo en adJ (cambiando el locale) produce ver
 ```
 SELECT 'Á' < 'B' COLLATE "es_co_utf_8";
 ```
-* Hace mucho no uso LibreOffice en OpenBSD si alguno puede probar ordenar 3 palabras en Calc: ñoño, mamá, papá.  En adJ, Libreoffice da el ordenamiento correcto en español dejando ñoño en medio de papá y mamá.
+* Si examinamos un directorio con firefox, el ordenamiento de los archivos será en inglés con OpenBSD..
+![image](https://user-images.githubusercontent.com/701221/158938930-0627b105-1054-40c0-b1aa-16d5951ccfb5.png)
+
 
 Casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes tanto en C como en perl, aunque falta:
 * En libc implementar algoritmo de comparación UNICODE
