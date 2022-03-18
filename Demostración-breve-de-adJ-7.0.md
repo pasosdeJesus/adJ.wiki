@@ -40,8 +40,7 @@ produce falso, mientras que lo análogo en adJ (cambiando el locale) produce ver
 ```
 SELECT 'Á' < 'B' COLLATE "es_co_utf_8";
 ```
-* Hace mucho no uso LibreOffice en OpenBSD si alguno puede probar ordenar 3 palabras en Calc: ñoño, mamá, papá debería dejar ñoño en medio de papá y mamá.
-
+* Hace mucho no uso LibreOffice en OpenBSD si alguno puede probar ordenar 3 palabras en Calc: ñoño, mamá, papá.  En adJ, Libreoffice da el ordenamiento correcto en español dejando ñoño en medio de papá y mamá.
 
 Casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes tanto en C como en perl, aunque falta:
 * En libc implementar algoritmo de comparación UNICODE
