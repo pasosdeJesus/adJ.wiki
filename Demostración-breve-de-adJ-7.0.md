@@ -42,9 +42,10 @@ SELECT 'Á' < 'B' COLLATE "es_co_utf_8";
 ```
 * Si examinamos un directorio con firefox, el ordenamiento de los archivos será en inglés con OpenBSD..
 ![image](https://user-images.githubusercontent.com/701221/158939000-5af31053-ec13-4bf0-bd5b-cc31cdd45a8a.png)
-
 * Si abrimos un archivo con gimp y ordenamos el listado de archivos por nombre, el ordenamiento será en inglés con OpenBSD
 ![image](https://user-images.githubusercontent.com/701221/158939625-63ed4cbe-a611-49d3-a40c-718cf2cabe5b.png)
+* `gnumeric` ordena en inglés en OpenBSD
+![image](https://user-images.githubusercontent.com/701221/158939901-bfff583a-4176-4b8f-976e-8af9b2857fca.png)
 
 
 Casí todo lo de xlocale opera para los locales de todos los paises hispanohablantes tanto en C como en perl, aunque falta:
