@@ -11,9 +11,9 @@
 
 # 3. Diferencia más compleja respecto a OpenBSD: xlocale
 
-Hemos resumido las diferencias en: <https://github.com/pasosdeJesus/adJ/blob/main/Novedades_OpenBSD.md>
+Hay varias diferencias que hemos resumido en <https://github.com/pasosdeJesus/adJ/blob/main/Novedades_OpenBSD.md> pero sin duda la más profunda hasta el momento es que adJ incluye locale y xlocale en la librería de C adaptados de FreeBSD, mientras que OpenBSD ha decidido no soportar esos componentes de POSIX.
 
-Las comparaciones o cotejaciones (collate) funcionan en muchos programas por ejemplo:
+En consecuencias las comparaciones o cotejaciones (en inglés collations) funcionan en muchos programas por ejemplo:
 
 * Con el paquete `colorls` modificado de adJ, en la terminal ejecutar:
 ```
