@@ -17,13 +17,22 @@ En consecuencias las comparaciones o cotejaciones (en inglés collations) funcio
 
 * Con el paquete `colorls` modificado de adJ, en la terminal ejecutar:
 ```
+export LANG=es_CO.UTF-8
 touch a
 touch í
 touch o
 ls -l
 ```
+que producirá
+```
+a í o
+```
+es decir el ordenamiento correcto en español, mientras que en OpenBSD producirá el ordenamiento en inglés:
+```
+a o í
+```
 
-* En PostgreSQL opera bien la cotejación (collate en ingleś). Por ejemplo en el PostgreSQL estándar de OpenBSD lo siguiente
+* Los portes de PostgreSQL estándar para OpenBSD al compilarse en adJ soportan buenas cotejaciones en español. Por ejemplo en el PostgreSQL estándar de OpenBSD lo siguiente
 ```
 SELECT 'Á' < 'B' COLLATE "es_CO.UTF-8";
 ```
