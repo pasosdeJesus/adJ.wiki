@@ -77,10 +77,10 @@ También vimos muy rápido el formulario de recolección de información (usado 
 
 # 5. Demostración muy breve de IPv6
 
-Ingresé a un servidor que tiene IPv6 pública mostramos que se le habían configurado 3 IPv6 al mismo:
-* Una dirección local única
-* Una dirección local de enalce
-* Una dirección pública suministrada por el proveedor
+Ingresé a un servidor que tiene IPv6 pública mostramos que tenía configuración de doble pila IPv4 e IPv6 y que se le habían configurado 3 IPv6 al mismo:
+* Una dirección local única que puede usarse en la red local (mientras los switches soporten IPv6)
+* Una dirección local de enalce que puede usarse en la red local 
+* Una dirección pública suministrada por el proveedor (que puede usarse en Internet con IPv).
 
 Hicimos ping6 a aprendieno.pasosdeJesus.org que resultó en:
 ```
