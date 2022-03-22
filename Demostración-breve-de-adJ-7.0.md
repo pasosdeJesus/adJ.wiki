@@ -57,10 +57,10 @@ pero en adJ quedan en español
 
 A la mayoría de programas del sistema base OpenBSD les ha venido quitando el soporte para locale que tenían, por lo que no cambiará su comportamiento al cambiar la variable de ambiente `LANG`.  Algunos portes no usan la librería de C para manejar el locale sino ICU (como libreoffice) o su propia librería (como chromium) así que en estos el locale opera bien incluso en OpenBSD.
 
-Casí todo lo de locale y xlocale opera para los locales de todos los países hispanohablantes tanto en C como en perl, aunque falta al menos:
+En adJ casí todo lo de locale y xlocale de la libraría de C opera para los locales de todos los países hispanohablantes tanto en C como en perl, aunque falta al menos:
 * En libc implementar algoritmo de comparación UNICODE para soportar otros idiomas
 * En libc implementar Thread Local Storage
-* Ampliar soporte para C++
+* Ampliar soporte para C++ --estamos trabajando en eso.
 * Verificar soporte de otros lenguajes de programación.
 
 
