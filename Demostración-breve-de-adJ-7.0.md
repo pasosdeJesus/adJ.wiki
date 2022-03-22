@@ -64,7 +64,7 @@ En adJ casí todo lo de locale y xlocale de la libraría de C opera para los loc
 * Verificar soporte de otros lenguajes de programación.
 
 
-# 4. Demostración extra-breve de SIVeL
+# 4. Demostración de SIVeL
 
 Es un sistema para recolectar y presentar casos de violencia socio política.
 
@@ -75,7 +75,7 @@ https://base.nocheyniebla.org/casos/mapaosm
 También vimos muy rápido el formulario de recolección de información (usado por varias ONGs a lo largo y ancho de Colombia).
 
 
-# 5. Demostración muy breve de IPv6
+# 5. Demostración de IPv6
 
 Ingresé a un servidor que tiene IPv6 pública mostramos que tenía configuración de doble pila IPv4 e IPv6 y que se le habían configurado 3 IPv6 al mismo:
 * Una dirección local única que puede usarse en la red local (mientras los switches soporten IPv6)
