@@ -17,7 +17,9 @@ Por lo que es para uso interno y tal vez por implementar (tal vez por libressl?)
 
 
 Esto produce por ejemplo con puma el error:
+```
 mini_ssl.c:102:5: error: incomplete definition of type 'struct dh_st'
+```
 
 Una solución parcial es compilar puma sin soporte de SSL:
 DISABLE_SSL=1 doas gem install puma
